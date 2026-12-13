@@ -4,7 +4,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 import streamlit as st
 
 
-st.secrets["GEMINI_API_KEY"] = GEMINI_API_KEY
+st.secrets["GEMINI_API_KEY"]
 st.title("! Ask for Questions !")
 input_text = st.text_input("search here")
 
