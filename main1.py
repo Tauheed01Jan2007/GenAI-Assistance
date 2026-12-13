@@ -1,5 +1,5 @@
 import os
-from constants import GEMINI_API_KEY 
+
 from langchain_google_genai import ChatGoogleGenerativeAI
 import streamlit as st
 
